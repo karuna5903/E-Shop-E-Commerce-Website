@@ -45,7 +45,7 @@ A modern, fast, and fully responsive e-commerce storefront designed to provide a
 
 2. **Navigate to the project directory:**
     ```bash
-    cd E-Shop-E-Commerce-Website
+    cd Ecommerce Website
   
 3. **Open the project:**
    
