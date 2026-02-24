@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | E-Store</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="Assets/CSS/styles.css" />
+  </head>
+  <body>
+    <!--Navbar Section start here-->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">E-Shop</a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">PRODUCTS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">CONTACT US</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--Navbar Section end here-->
+
+    <!--Contact Section start here-->
+    <div class="container my-5">
+      <div class="text-center mb-5">
+        <h1 class="fw-bold">Get In Touch</h1>
+        <p class="text-muted">Have questions? We're here to help.</p>
+      </div>
+
+      <div class="row g-5">
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm p-4 h-100 bg-light">
+            <h4 class="mb-4">Contact Information</h4>
+            <div class="d-flex mb-3">
+              <i class="fas fa-map-marker-alt text-primary me-3 mt-1"></i>
+              <p>
+                123 Business Avenue, Tech Park,<br />Mumbai, Maharashtra 400001
+              </p>
+            </div>
+            <div class="d-flex mb-3">
+              <i class="fas fa-phone-alt text-primary me-3 mt-1"></i>
+              <p>+91 9786 6776 236</p>
+            </div>
+            <div class="d-flex mb-3">
+              <i class="fas fa-envelope text-primary me-3 mt-1"></i>
+              <p>e-shop.support@gmail.com</p>
+            </div>
+            <div class="mt-4">
+              <h5>Follow Us</h5>
+              <div class="d-flex gap-3 fs-4 mt-2">
+                <a href="#" class="text-primary"
+                  ><i class="fab fa-facebook"></i
+                ></a>
+                <a href="#" class="text-info"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-danger"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-8">
+          <div class="card border-0 shadow-sm p-4 bg-light">
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="userName" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="userName"
+                    placeholder="John Doe"
+                  />
+                  <div
+                    class="error-msg text-danger small mt-1"
+                    id="nameError"
+                  ></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="userEmail" class="form-label"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="userEmail"
+                    placeholder="name@example.com"
+                  />
+                  <div
+                    class="error-msg text-danger small mt-1"
+                    id="emailError"
+                  ></div>
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="subject"
+                    placeholder="Order Inquiry"
+                  />
+                  <div
+                    class="error-msg text-danger small mt-1"
+                    id="subjectError"
+                  ></div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                  ></textarea>
+                  <div
+                    class="error-msg text-danger small mt-1"
+                    id="messageError"
+                  ></div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary btn-lg w-100">
+                    Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+            <div id="formSuccess" class="alert alert-success mt-3 d-none">
+              Thank you! Your message has been sent successfully.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Contact Section end here-->
+
+    <!--Footer Section start here-->
+    <footer class="bg-dark py-5">
+      <div class="container">
+        <div class="row text-white g-4">
+          <div class="col-md-6 col-lg-3">
+            <a
+              class="text-uppercase text-decoration-none brand text-white fw-bold"
+              href="index.html"
+              >E-Shop</a
+            >
+            <p class="text-white mt-3">
+              We provide hight quality products at a accessible prices.
+            </p>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <h5 class="fw-light">Links</h5>
+            <ul class="list-unstyled">
+              <li class="my-3">
+                <a
+                  href="index.html"
+                  class="text-white text-decoration-none text-white"
+                >
+                  <i class="fas fa-chevron-right me-1"></i> Home
+                </a>
+              </li>
+              <li class="my-3">
+                <a
+                  href="products.html"
+                  class="text-white text-decoration-none text-white"
+                >
+                  <i class="fas fa-chevron-right me-1"></i> Products
+                </a>
+              </li>
+              <li class="my-3">
+                <a
+                  href="category.html"
+                  class="text-white text-decoration-none text-white"
+                >
+                  <i class="fas fa-chevron-right me-1"></i> Category
+                </a>
+              </li>
+              <li class="my-3">
+                <a
+                  href="about.html"
+                  class="text-white text-decoration-none text-white"
+                >
+                  <i class="fas fa-chevron-right me-1"></i> About
+                </a>
+              </li>
+              <li class="my-3">
+                <a
+                  href="contact.html"
+                  class="text-white text-decoration-none text-white"
+                >
+                  <i class="fas fa-chevron-right me-1"></i> Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <h5 class="fw-light mb-3">Contact Us</h5>
+            <div
+              class="d-flex justify-content-start align-items-start my-2 text-white"
+            >
+              <span class="me-3">
+                <i class="fas fa-map-marked-alt"></i>
+              </span>
+              <span class="fw-light">
+                123 Business Avenue, Tech Park, Mumbai, Maharashtra 400001
+              </span>
+            </div>
+            <div
+              class="d-flex justify-content-start align-items-start my-2 text-white"
+            >
+              <span class="me-3">
+                <i class="fas fa-envelope"></i>
+              </span>
+              <span class="fw-light"> e-shop.support@gmail.com </span>
+            </div>
+            <div
+              class="d-flex justify-content-start align-items-start my-2 text-white"
+            >
+              <span class="me-3">
+                <i class="fas fa-phone-alt"></i>
+              </span>
+              <span class="fw-light"> +9786 6776 236 </span>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <h5 class="fw-light mb-3">Follow Us</h5>
+            <div>
+              <ul class="list-unstyled d-flex">
+                <li>
+                  <a
+                    href="#"
+                    class="text-white text-decoration-none text-white fs-4 me-4"
+                  >
+                    <i class="fab fa-facebook-f"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-white text-decoration-none text-white fs-4 me-4"
+                  >
+                    <i class="fab fa-twitter"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-white text-decoration-none text-white fs-4 me-4"
+                  >
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-white text-decoration-none text-white fs-4 me-4"
+                  >
+                    <i class="fab fa-pinterest"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <hr />
+          <div class="container">
+            <p class="text-center">
+              &copy; 2025 E-Shop | Project: E-commerce Website Design. All
+              rights reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!--Footer Section end here-->
+
+    <!--scroll to top button-->
+    <button
+      id="scrollToTopBtn"
+      class="btn btn-danger rounded-circle p-3 shadow"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Assets/JS/contact-script.js"></script>
+  </body>
+</html>
